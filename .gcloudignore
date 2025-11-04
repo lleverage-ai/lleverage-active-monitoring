@@ -1,0 +1,13 @@
+.gcloudignore
+.git
+.gitignore
+README.md
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+*.zip
+
+
+

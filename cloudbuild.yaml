@@ -1,0 +1,23 @@
+# Google Cloud Build configuration for deploying Cloud Function
+steps:
+  - name: 'gcr.io/cloud-builders/gcloud'
+    args:
+      - 'functions'
+      - 'deploy'
+      - 'activeMonitoring'
+      - '--gen2'
+      - '--runtime=nodejs18'
+      - '--region=us-central1'
+      - '--source=.'
+      - '--entry-point=activeMonitoring'
+      - '--trigger-topic=active-monitoring-schedule'
+      - '--timeout=540s'
+      - '--memory=256MB'
+      - '--set-env-vars=SMOKE_TEST_API_URL=${_SMOKE_TEST_API_URL},SLACK_WEBHOOK_URL=${_SLACK_WEBHOOK_URL}'
+
+substitutions:
+  _SMOKE_TEST_API_URL: 'https://lqnc85.lleverage.run/li8yb6pr'
+  _SLACK_WEBHOOK_URL: 'YOUR_SLACK_WEBHOOK_URL'
+
+
+

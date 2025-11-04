@@ -1,0 +1,27 @@
+{
+  "name": "lleverage-active-monitoring",
+  "version": "1.0.0",
+  "description": "Automated active monitoring for Lleverage platform with Slack notifications",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": [
+    "monitoring",
+    "active-monitoring",
+    "slack",
+    "lleverage"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "form-data": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
+
+
